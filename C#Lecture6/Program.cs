@@ -63,3 +63,67 @@ void StringTrim()
     Console.WriteLine(trimtext);
 }
 StringTrim();
+
+void StringSubtring()
+{
+    string text = "Programming";
+    string substring = text.Substring(0, 7);
+    Console.WriteLine(text.Substring(3,4));
+    Console.WriteLine(substring);
+}
+
+StringSubtring();
+
+void StringEquals()
+{
+    string password = "pas1234";
+
+    Console.WriteLine("enter logins password");
+    string loginsPassword = Console.ReadLine();
+
+    bool isCorrect = password.Equals(loginsPassword);
+    
+    if(isCorrect)
+    {
+          Console.ForegroundColor = ConsoleColor.Green;
+         Console.WriteLine("warmatebit shexvedit");
+    }
+    else
+    {
+        Console.ForegroundColor = ConsoleColor.Red;
+        Console.WriteLine("arasworad shexvedit");
+    }
+    
+}
+StringEquals();
+
+void StingSplit()
+{
+    string fruits = "apple,banana,orange";
+
+    string[] fruitArray = fruits.Split(',');
+
+    foreach (string fruit in fruitArray)
+    {
+        Console.WriteLine(fruit);
+    }
+}
+StingSplit();
+
+void StringReplace()
+{
+    string text = "I like programming. Programming is fun!";
+    string newText = text.Replace("Programming", "C#");
+    Console.WriteLine(newText);
+}
+
+StringReplace();
+
+void StringContains()
+{
+    string text = "Hello, how are you?";
+    bool containsHello = text.Contains("Hello");
+    bool containsHi = text.Contains("Hi");
+    Console.WriteLine($"Contains 'Hello': {containsHello}");
+    Console.WriteLine($"Contains 'Hi': {containsHi}");
+}
